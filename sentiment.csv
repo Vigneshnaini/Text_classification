@@ -1,0 +1,227 @@
+text,label
+"I absolutely love this!",positive
+"This is amazing",positive
+"Superb experience",positive
+"Really happy with this",positive
+"Best thing ever",positive
+"Totally fantastic",positive
+"Love it so much",positive
+"I'm very satisfied",positive
+"Such a great moment",positive
+"Feeling very joyful",positive
+"Pure bliss!",positive
+"Couldn't be happier",positive
+"Highly recommended!",positive
+"This made my day",positive
+"I'm smiling so much",positive
+"Great quality and support",positive
+"Delightful!",positive
+"Brilliant!",positive
+"So good!",positive
+"I'm thrilled",positive
+"Fantastic effort",positive
+"Impressive results",positive
+"This is top-notch",positive
+"I enjoy this a lot",positive
+"Wonderful service",positive
+"Truly great",positive
+"Works perfectly!",positive
+"I feel awesome",positive
+"Really delightful",positive
+"10/10 experience",positive
+"This is lovely",positive
+"I feel great",positive
+"Extremely happy",positive
+"Best purchase",positive
+"Absolutely love it",positive
+"This is bad",negative
+"I hate this",negative
+"Terrible experience",negative
+"Very disappointing",negative
+"Worst thing ever",negative
+"I'm furious",negative
+"Totally useless",negative
+"This is garbage",negative
+"I regret buying this",negative
+"I'm really angry",negative
+"I can't stand this",negative
+"Such a horrible day",negative
+"I'm crying inside",negative
+"I feel depressed",negative
+"Extremely frustrating",negative
+"Failed completely",negative
+"Not acceptable!",negative
+"Awful service",negative
+"Pathetic performance",negative
+"Really sad",negative
+"I'm unhappy",negative
+"Disgusting!",negative
+"I hate waiting",negative
+"This hurts me",negative
+"Shocking!",negative
+"I'm frustrated",negative
+"I feel lonely",negative
+"Heartbreaking",negative
+"Anger level 100",negative
+"I feel terrible",negative
+"It's okay",neutral
+"Not sure how I feel",neutral
+"Could be better",neutral
+"Just average",neutral
+"No strong feelings",neutral
+"I'm indifferent",neutral
+"Meh",neutral
+"Neither good nor bad",neutral
+"I'm unsure",neutral
+"Does the job",neutral
+"Not impressed",neutral
+"I'm calm",neutral
+"It's fine I guess",neutral
+"Nothing special",neutral
+"Ok-ish experience",neutral
+"I don't have an opinion",neutral
+"This is acceptable",neutral
+"Just fine",neutral
+"Normal experience",neutral
+"Routine stuff",neutral
+"I feel neutral about this",neutral
+"Could improve",neutral
+"It's normal",neutral
+"Typical",neutral
+"Alright",neutral
+"I’m happy but tired",positive
+"I’m sad but okay",neutral
+"I love the support",positive
+"Bad but manageable",neutral
+"So good but expensive",positive
+"Worst but expected",neutral
+"Loved it but slow",positive
+"Not bad actually",positive
+"Not good honestly",neutral
+"Angry but recovering",neutral
+"So happy for this",positive
+"So sad for this",negative
+"I really enjoy this",positive
+"I really dislike this",negative
+"Feeling low but trying",neutral
+"Feeling high but calm",positive
+"Very bad experience",negative
+"Very good experience",positive
+"Neutral vibes",neutral
+"Great but confusing",neutral
+"I’m impressed",positive
+"I’m depressed",negative
+"I feel fine",neutral
+"I feel great",positive
+"I feel bad",negative
+"I'm not sure",neutral
+"I'm certain it's great",positive
+"I'm certain it's bad",negative
+"I'm certain it's okay",neutral
+"This is very good",positive
+"This is very bad",negative
+"This is very okay",neutral
+"I'm really happy",positive
+"I'm really sad",negative
+"I'm really neutral",neutral
+"I'm satisfied",positive
+"I'm dissatisfied",negative
+"I'm neither satisfied nor dissatisfied",neutral
+"Really love it",positive
+"Really hate it",negative
+"Neutral feelings",neutral
+"Happy!",positive
+"Sad!",negative
+"Okay!",neutral
+"I enjoy it",positive
+"I don't enjoy it",negative
+"I don't care much",neutral
+"I feel wonderful",positive
+"I feel awful",negative
+"I feel nothing",neutral
+"This is delightful",positive
+"This is painful",negative
+"This is fine",neutral
+"I'm excited",positive
+"I'm angry",negative
+"I'm emotionless",neutral
+"I'm proud",positive
+"I'm ashamed",negative
+"I'm blank",neutral
+"This is excellent",positive
+"This is terrible",negative
+"This is okay",neutral
+"I'm ecstatic",positive
+"I'm enraged",negative
+"I'm bored",neutral
+"This is beautiful",positive
+"This is ugly",negative
+"This is regular",neutral
+"I'm calm but happy",positive
+"I'm calm but sad",neutral
+"I'm calm but angry",negative
+"This is the best",positive
+"This is the worst",negative
+"This is typical",neutral
+"I'm hopeful",positive
+"I'm hopeless",negative
+"I'm just here",neutral
+"This is satisfying",positive
+"This is annoying",negative
+"This is moderate",neutral
+"I'm laughing",positive
+"I'm mourning",negative
+"I'm observing",neutral
+"I'm grateful",positive
+"I'm hateful",negative
+"I'm neutral",neutral
+"This is sweet",positive
+"This is bitter",negative
+"This is plain",neutral
+"I'm relieved",positive
+"I'm stressed",negative
+"I'm normal",neutral
+"I'm glowing",positive
+"I'm burning with anger",negative
+"I'm just passing time",neutral
+"This is positive energy",positive
+"This is negative energy",negative
+"This is neutral energy",neutral
+"I'm happy overall",positive
+"I'm sad overall",neutral
+"I'm angry overall",negative
+"I'm feeling balanced",neutral
+"I'm feeling wonderful",positive
+"I'm feeling horrible",negative
+"I'm feeling nothing much",neutral
+"This is outstanding!",positive
+"This is depressing!",negative
+"This is okay-ish!",neutral
+"I'm confused but okay",neutral
+"I'm confused but happy",positive
+"I'm confused but angry",negative
+"I'm delighted overall",positive
+"I'm disappointed overall",negative
+"I'm neutral overall",neutral
+"This feels great!",positive
+"This feels bad!",negative
+"This feels okay!",neutral
+"I'm angry but okay",neutral
+"I'm happy but okay",positive
+"I'm sad but okay",neutral
+"This is unexpectedly good",positive
+"This is unexpectedly bad",negative
+"This is as expected",neutral
+"I'm satisfied overall",positive
+"I'm dissatisfied overall",negative
+"I'm moderate overall",neutral
+"I'm extremely happy",positive
+"I'm extremely sad",negative
+"I'm extremely angry",negative
+"I'm feeling average",neutral
+"This is quite good",positive
+"This is quite bad",negative
+"This is quite average",neutral
+"I'm feeling fine",neutral
+"I'm feeling awful",negative
+"I'm feeling awesome",positive
